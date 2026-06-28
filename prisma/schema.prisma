@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Transaction {
+  id             String   @id @default(cuid())
+  date           DateTime @default(now())
+  category       String
+  amount         Float
+  note           String
+  type           String
+  telegramChatId String
+  createdAt      DateTime @default(now())
+}
+
+model Budget {
+  id             String @id @default(cuid())
+  telegramChatId String
+  category       String
+  amount         Float
+  month          Int
+  year           Int
+  createdAt      DateTime @default(now())
+
+  @@unique([telegramChatId, category, month, year])
+}
