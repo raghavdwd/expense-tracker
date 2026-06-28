@@ -14,7 +14,7 @@ export function CategoryBudgets({
 
   if (items.length === 0) {
     return (
-      <div className="bg-card border border-border rounded-xl p-5">
+      <div className="bg-card border border-border rounded-xl p-6">
         <h3 className="text-sm font-semibold mb-1">Spending by Category</h3>
         <p className="text-muted-foreground text-sm">No data yet</p>
       </div>
@@ -22,7 +22,7 @@ export function CategoryBudgets({
   }
 
   return (
-    <div className="bg-card border border-border rounded-xl p-5">
+    <div className="bg-card border border-border rounded-xl p-6">
       <h3 className="text-sm font-semibold mb-3">Spending by Category</h3>
       <div className="space-y-3">
         {items.map((c) => {

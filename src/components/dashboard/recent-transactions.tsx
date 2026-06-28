@@ -47,7 +47,7 @@ export function RecentTransactions({ transactions: initial }: { transactions: Tr
 
   if (total === 0) {
     return (
-      <div className="bg-card border border-border rounded-xl p-5">
+      <div className="bg-card border border-border rounded-xl p-6">
         <h3 className="text-sm font-semibold mb-1">Recent Transactions</h3>
         <p className="text-muted-foreground text-sm">No transactions yet</p>
       </div>
@@ -55,7 +55,7 @@ export function RecentTransactions({ transactions: initial }: { transactions: Tr
   }
 
   return (
-    <div className="bg-card border border-border rounded-xl p-5">
+    <div className="bg-card border border-border rounded-xl p-6">
       <h3 className="text-sm font-semibold mb-3">Recent Transactions</h3>
       <div className="space-y-1">
         {txns.map((t) => (

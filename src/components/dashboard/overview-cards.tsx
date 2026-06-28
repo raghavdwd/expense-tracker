@@ -19,9 +19,9 @@ export function OverviewCards({
   ]
 
   return (
-    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+    <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
       {cards.map((c) => (
-        <div key={c.label} className="bg-card border border-border rounded-xl p-4">
+        <div key={c.label} className="bg-card border border-border rounded-xl p-5">
           <p className="text-muted-foreground text-xs uppercase tracking-wider">{c.label}</p>
           <p className={`text-2xl font-bold mt-1 ${c.color}`}>
             {currency}{c.value.toLocaleString()}

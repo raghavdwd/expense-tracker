@@ -29,7 +29,7 @@ export function DashboardHome({ data: initial }: { data: DashboardData }) {
   }, [])
 
   return (
-    <div className="min-h-screen bg-background p-4 md:p-8 space-y-6 w-full">
+    <div className="min-h-screen bg-background p-5 md:p-10 space-y-8 w-full">
       <header className="mb-2">
         <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
         <p className="text-muted-foreground text-sm">
@@ -39,13 +39,13 @@ export function DashboardHome({ data: initial }: { data: DashboardData }) {
 
       <OverviewCards summary={data.summary} />
 
-      <div className="grid gap-6 lg:grid-cols-2 w-full">
-        <div className="space-y-6">
+      <div className="grid gap-8 lg:grid-cols-2 w-full">
+        <div className="space-y-8">
           <BudgetProgress summary={data.summary} dailyBurn={data.dailyBurn} />
           <CategoryBudgets categories={data.categories} budgets={data.categoryBudgets} />
           <RecentTransactions transactions={data.transactions} />
         </div>
-        <div className="space-y-6">
+        <div className="space-y-8">
           <CategoryDonut categories={data.categories} />
           <DailyBurnChart data={data.dailyBurn} />
           <TrendChart data={data.trend} />

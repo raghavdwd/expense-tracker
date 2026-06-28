@@ -7,7 +7,7 @@ const COLORS = ["#3b82f6", "#ef4444", "#22c55e", "#f59e0b", "#8b5cf6", "#ec4899"
 export function CategoryDonut({ categories }: { categories: { category: string; total: number; percentage: number }[] }) {
   if (categories.length === 0) {
     return (
-      <div className="bg-card border border-border rounded-xl p-5">
+      <div className="bg-card border border-border rounded-xl p-6">
         <h3 className="text-sm font-semibold mb-1">Spending by Category</h3>
         <p className="text-muted-foreground text-sm">No transactions yet</p>
       </div>
@@ -15,7 +15,7 @@ export function CategoryDonut({ categories }: { categories: { category: string; 
   }
 
   return (
-    <div className="bg-card border border-border rounded-xl p-5">
+    <div className="bg-card border border-border rounded-xl p-6">
       <h3 className="text-sm font-semibold mb-3">Spending by Category</h3>
       <ResponsiveContainer width="100%" height={240}>
         <PieChart>

@@ -9,7 +9,7 @@ export function BudgetProgress({
 }) {
   if (!summary.budget) {
     return (
-      <div className="bg-card border border-border rounded-xl p-5">
+      <div className="bg-card border border-border rounded-xl p-6">
         <h3 className="text-sm font-semibold mb-1">Monthly Budget</h3>
         <p className="text-muted-foreground text-sm">No budget set</p>
       </div>
@@ -23,7 +23,7 @@ export function BudgetProgress({
   const color = pct > 90 ? "bg-red-500" : pct > 70 ? "bg-yellow-500" : "bg-blue-500"
 
   return (
-    <div className="bg-card border border-border rounded-xl p-5">
+    <div className="bg-card border border-border rounded-xl p-6">
       <h3 className="text-sm font-semibold mb-3">Monthly Budget</h3>
       <div className="flex justify-between text-sm mb-1">
         <span className="text-muted-foreground">{summary.budget.spent.toLocaleString()} spent</span>

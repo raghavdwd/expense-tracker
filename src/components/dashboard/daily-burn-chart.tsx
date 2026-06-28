@@ -9,7 +9,7 @@ export function DailyBurnChart({ data }: { data: { date: string; cumulative: num
   }))
 
   return (
-    <div className="bg-card border border-border rounded-xl p-5">
+    <div className="bg-card border border-border rounded-xl p-6">
       <h3 className="text-sm font-semibold mb-3">Daily Burn</h3>
       <ResponsiveContainer width="100%" height={260}>
         <LineChart data={chartData}>
